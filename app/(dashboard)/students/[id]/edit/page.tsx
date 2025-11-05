@@ -29,6 +29,9 @@ export default function EditStudentPage() {
     setValue,
   } = useForm<StudentFormData>({
     resolver: zodResolver(studentSchema),
+    defaultValues: {
+      is_transport_user: false,
+    },
   });
 
   useEffect(() => {

@@ -46,7 +46,7 @@ export default function AddStudentPage() {
     handleSubmit,
     formState: { errors },
   } = useForm<StudentFormData>({
-    resolver: zodResolver(studentSchema) as any,
+    resolver: zodResolver(studentSchema),
     defaultValues: {
       admission_number: generateAdmissionNumber(),
       admission_date: new Date().toISOString().split("T")[0],

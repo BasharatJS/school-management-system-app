@@ -71,7 +71,7 @@ export const studentSchema = z.object({
     .or(z.literal('')),
 
   // Additional Info
-  is_transport_user: z.boolean().optional().default(false),
+  is_transport_user: z.boolean(),
 });
 
 // Teacher Form Validation
